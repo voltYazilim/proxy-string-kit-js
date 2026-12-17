@@ -13,7 +13,7 @@
     }
   },
   "bin": {
-    "proxy-kit": "./bin/proxy-kit.mjs"
+    "proxy-kit": "bin/proxy-kit.mjs"
   },
   "files": [
     "src/",
