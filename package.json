@@ -1,0 +1,52 @@
+{
+  "name": "proxy-string-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency proxy string parser, normalizer, geo/sticky builder, and Chromium MV3 auth extension generator for Playwright, Puppeteer, Axios, and undici.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "default": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "proxy-kit": "./bin/proxy-kit.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "proxy",
+    "proxy-parser",
+    "socks5",
+    "playwright",
+    "puppeteer",
+    "axios",
+    "undici",
+    "web-scraping",
+    "chromium-extension",
+    "residential-proxy"
+  ],
+  "author": "Volt Yazilim <support@hasproxy.com> (https://hasproxy.com)",
+  "license": "MIT",
+  "homepage": "https://hasproxy.com/en/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voltYazilim/proxy-string-kit-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voltYazilim/proxy-string-kit-js/issues"
+  }
+}
